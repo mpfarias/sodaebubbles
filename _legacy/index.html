@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Soda & Bubbles — sodas italianas e bubble teas com explosão de sabores. Sip. Pop. Refresh."
+    />
+    <title>Soda & Bubbles — Sip. Pop. Refresh.</title>
+    <link rel="icon" href="assets/logo-sb.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="orb orb--cyan"></span>
+      <span class="orb orb--pink"></span>
+      <span class="orb orb--lime"></span>
+      <div class="bubbles" id="bubbles"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Soda & Bubbles — início">
+        <img src="assets/logo-sb.png" alt="" width="48" height="48" />
+        <span class="brand__name">Soda <em>&amp;</em> Bubbles</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn--pink" href="#cardapio">Pedir agora</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="pill">Sip. Pop. Refresh.</p>
+          <h1 class="hero__brand">
+            Soda <span class="amp">&amp;</span> Bubbles
+          </h1>
+          <p class="hero__lead">
+            Uma experiência neon de sabores.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--cyan" href="#cardapio">Ver cardápio</a>
+            <a class="btn btn--ghost" href="#experiencia">Copo LED</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img
+            class="hero__logo"
+            src="assets/logo-sb.png"
+            alt="Logo S&B — copo arco-íris com splash neon"
+            width="520"
+            height="520"
+          />
+        </div>
+      </section>
+
+      <section class="features" aria-label="Diferenciais">
+        <article class="feature">
+          <div class="feature__icon feature__icon--splash" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path
+                d="M32 8c8 10 22 14 22 28a22 22 0 1 1-44 0c0-14 14-18 22-28Z"
+                fill="url(#splash)"
+                opacity=".9"
+              />
+              <circle cx="22" cy="36" r="4" fill="#00E5FF" />
+              <circle cx="38" cy="30" r="3" fill="#FF2095" />
+              <circle cx="34" cy="44" r="2.5" fill="#FFD600" />
+              <defs>
+                <linearGradient id="splash" x1="10" y1="8" x2="54" y2="56">
+                  <stop stop-color="#00E5FF" />
+                  <stop offset=".45" stop-color="#FF2095" />
+                  <stop offset="1" stop-color="#FFD600" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h2>Colorido</h2>
+          <p>Sabores vibrantes que brilham no copo.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path
+                d="M32 10v8M32 46v8M10 32h8M46 32h8M16 16l6 6M42 42l6 6M48 16l-6 6M22 42l-6 6"
+                stroke="#00E5FF"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <circle cx="32" cy="32" r="10" stroke="#00E5FF" stroke-width="3" />
+            </svg>
+          </div>
+          <h2>Refrescante</h2>
+          <p>Geladas, leves e feitas na hora.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <circle cx="24" cy="38" r="10" fill="#00E5FF" opacity=".85" />
+              <circle cx="40" cy="28" r="8" fill="#A855F7" opacity=".9" />
+              <circle cx="44" cy="44" r="6" fill="#FF2095" />
+            </svg>
+          </div>
+          <h2>Com bolhas</h2>
+          <p>Textura crocante e diversão em cada gole.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path
+                d="M22 18h20l-2 30a8 8 0 0 1-8 7 8 8 0 0 1-8-7l-2-30Z"
+                fill="#0A1A3A"
+                stroke="#39FF14"
+                stroke-width="2.5"
+              />
+              <path d="M28 10h8v10h-8V10Z" fill="#39FF14" opacity=".7" />
+              <path d="M32 4v8" stroke="#00E5FF" stroke-width="3" stroke-linecap="round" />
+              <ellipse cx="32" cy="34" rx="6" ry="10" fill="#FF2095" opacity=".55" />
+            </svg>
+          </div>
+          <h2>Copo LED</h2>
+          <p>A opção que transforma a noite.</p>
+        </article>
+      </section>
+
+      <section class="menu" id="cardapio">
+        <header class="section-head">
+          <p class="eyebrow">Cardápio</p>
+          <h2>Escolha sua explosão de sabor</h2>
+          <p>Consulte disponibilidade de sabores no ponto de venda.</p>
+        </header>
+
+        <div class="menu-block">
+          <div class="menu-block__head">
+            <h3>Sodas Italianas</h3>
+            <span class="price-pill">500&nbsp;ml · R$&nbsp;16,90</span>
+          </div>
+          <ul class="drink-grid">
+            <li class="drink" data-flavor="apple">
+              <span class="drink__num">01</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Maçã Verde</h4>
+              <p>Doce, ácida e neon.</p>
+            </li>
+            <li class="drink" data-flavor="lemon">
+              <span class="drink__num">02</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Limão</h4>
+              <p>Twist cítrico e limpo.</p>
+            </li>
+            <li class="drink" data-flavor="passion">
+              <span class="drink__num">03</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Maracujá</h4>
+              <p>Tropical e intenso.</p>
+            </li>
+            <li class="drink" data-flavor="berry">
+              <span class="drink__num">04</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Morango</h4>
+              <p>Suave e vibrante.</p>
+            </li>
+            <li class="drink" data-flavor="cran">
+              <span class="drink__num">05</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Cranberry</h4>
+              <p>Azedinho e sofisticado.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-block menu-block--tea">
+          <div class="menu-block__head">
+            <h3>Bubble Teas</h3>
+            <span class="price-pill price-pill--pink">500&nbsp;ml · R$&nbsp;21,90</span>
+          </div>
+          <ul class="drink-grid">
+            <li class="drink drink--boba" data-flavor="apple">
+              <span class="drink__num">01</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__pearls"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Maçã Verde <small>+ chá verde</small></h4>
+              <p>Matcha pop refrescante.</p>
+            </li>
+            <li class="drink drink--boba" data-flavor="lemon">
+              <span class="drink__num">02</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__pearls"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Limão <small>+ chá verde</small></h4>
+              <p>Citrus tea com bolhas.</p>
+            </li>
+            <li class="drink drink--boba" data-flavor="passion">
+              <span class="drink__num">03</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__pearls"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Maracujá <small>+ chá verde</small></h4>
+              <p>Passion tea explosivo.</p>
+            </li>
+            <li class="drink drink--boba" data-flavor="berry">
+              <span class="drink__num">04</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__pearls"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Morango <small>+ chá verde</small></h4>
+              <p>Doce com textura boba.</p>
+            </li>
+            <li class="drink drink--boba" data-flavor="cran">
+              <span class="drink__num">05</span>
+              <div class="drink__cup" aria-hidden="true">
+                <span class="drink__liquid"></span>
+                <span class="drink__pearls"></span>
+                <span class="drink__straw"></span>
+                <span class="drink__lid"></span>
+              </div>
+              <h4>Cranberry <small>+ chá verde</small></h4>
+              <p>Frutado e marcante.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="experience" id="experiencia">
+        <div class="experience__glow" aria-hidden="true"></div>
+        <div class="experience__copy">
+          <p class="eyebrow">Destaque</p>
+          <h2>Copo LED: a noite ganha cor</h2>
+          <p>
+            Peça a opção com copo LED e leve a vibe S&amp;B para a festa —
+            brilho, bolhas e sabor no mesmo gole.
+          </p>
+          <a class="btn btn--lime" href="#contato">Quero experimentar</a>
+        </div>
+        <figure class="experience__media">
+          <img
+            src="assets/menu-destaque.png"
+            alt="Cardápio Soda & Bubbles com sodas e bubble teas neon"
+            width="640"
+            height="800"
+            loading="lazy"
+          />
+        </figure>
+      </section>
+
+      <section class="cta" id="contato">
+        <div class="cta__panel">
+          <img
+            class="cta__mark"
+            src="assets/logo-sb.png"
+            alt=""
+            width="120"
+            height="120"
+          />
+          <h2>Vem provar essa explosão de sabores!</h2>
+          <p>Siga a gente e fique por dentro dos lançamentos.</p>
+          <div class="cta__actions">
+            <a
+              class="btn btn--cyan"
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+            <a class="btn btn--ghost" href="https://wa.me/" target="_blank" rel="noopener noreferrer"
+              >WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__brand">
+        <img src="assets/logo-sb.png" alt="" width="40" height="40" />
+        <div>
+          <strong>Soda &amp; Bubbles</strong>
+          <span>Sip. Pop. Refresh.</span>
+        </div>
+      </div>
+      <p>© <span id="year"></span> Soda &amp; Bubbles. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
