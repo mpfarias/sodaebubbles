@@ -73,6 +73,37 @@ body {
   box-shadow: var(--glow-lime);
 }
 
+.site-header {
+  background:
+    linear-gradient(
+      105deg,
+      rgba(10, 26, 58, 0.94) 0%,
+      rgba(88, 28, 135, 0.55) 48%,
+      rgba(10, 26, 58, 0.94) 100%
+    );
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(
+      90deg,
+      transparent,
+      rgba(0, 229, 255, 0.55),
+      rgba(255, 32, 149, 0.65),
+      rgba(168, 85, 247, 0.45),
+      transparent
+    )
+    1;
+  box-shadow: 0 10px 40px rgba(168, 85, 247, 0.12);
+}
+
+.site-header__drawer {
+  background: linear-gradient(
+    180deg,
+    rgba(88, 28, 135, 0.45),
+    rgba(5, 10, 27, 0.96)
+  );
+  border-bottom: 1px solid rgba(255, 32, 149, 0.25);
+}
+
 .glass-panel {
   background:
     linear-gradient(rgba(10, 26, 58, 0.78), rgba(5, 10, 27, 0.88)),
